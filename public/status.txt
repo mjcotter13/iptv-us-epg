@@ -1,7 +1,7 @@
-generated_utc=2026-12-08T21:51:24.474537+00:00
-candidate_channels_with_current_or_future_programmes=671
-previous_channels_with_current_or_future_programmes=607
-preserved_channels_from_previous=0
+generated_utc=2026-12-10T00:42:07.820999+00:00
+candidate_channels_with_current_or_future_programmes=670
+previous_channels_with_current_or_future_programmes=606
+preserved_channels_from_previous=1
 published_channels_with_current_or_future_programmes=671
 known_good_baseline_commit=4c6d667
 known_good_baseline_historical_matches=694
