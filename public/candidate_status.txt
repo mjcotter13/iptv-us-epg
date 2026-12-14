@@ -1,7 +1,7 @@
-playlist_channels=1541
-matched_channels=663
+playlist_channels=1540
+matched_channels=662
 unmatched_channels=878
-primary_matches=453
+primary_matches=452
 fallback_matches=158
 additive_matches=52
 pluto_additive_matches=15
