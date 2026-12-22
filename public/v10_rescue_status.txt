@@ -1,11 +1,11 @@
 playlist_channels=1556
-covered_before_v10=676
-eligible_for_rescue=880
-v10_rescued_channels=18
+covered_before_v10=677
+eligible_for_rescue=879
+v10_rescued_channels=16
 pluto_tv_us_matches=10
 plex_us_matches=2
 samsung_tv_plus_us_matches=0
-roku_matches=6
+roku_matches=4
 pbs_matches=0
 mjh_combined_matches=0
-remaining_after_v10=862
+remaining_after_v10=863
