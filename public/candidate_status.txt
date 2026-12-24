@@ -1,10 +1,10 @@
 playlist_channels=1549
-matched_channels=672
-unmatched_channels=877
-primary_matches=451
+matched_channels=671
+unmatched_channels=878
+primary_matches=450
 fallback_matches=168
 additive_matches=53
 pluto_additive_matches=15
 samsung_additive_matches=18
 targeted_v7_matches=20
-high_value_unmatched=206
+high_value_unmatched=207
